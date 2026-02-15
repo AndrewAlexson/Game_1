@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/">
+        <file>Fon_kosmos.png</file>
+        <file>NLO_2.png</file>
+    </qresource>
+</RCC>
