@@ -20,6 +20,8 @@ Ball::~Ball()
 
 void Ball::draw_ball()
 {
+    //for git
+
     // check collision with left racquet
     if(x_top+d_x<=windows_size->width()/3)chek_left_collision();
 
